@@ -1,5 +1,4 @@
-## [Python](https://www.python.org/)
-For those who would like to use Python for this course, use of additional tools such as:
+For those who would like to use [Python](https://www.python.org/) for this course, use of additional tools such as:
 
 * [Jupyter](http://jupyter.org/)  
 <img src="http://jupyter.org/assets/nav_logo.svg" width="200">
