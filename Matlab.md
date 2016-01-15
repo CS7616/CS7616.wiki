@@ -1,2 +1,1 @@
-## [MATLAB](http://www.mathworks.com/products/matlab)
-An academic license is available through the university, check your department for access details. Jupyter does support a MATLAB kernel, although this is still under [active development](https://github.com/calysto/matlab_kernel).
+An academic license of [MATLAB](http://www.mathworks.com/products/matlab) is available through the university, check your department for access details. Jupyter does support a MATLAB kernel, although this is still under [active development](https://github.com/calysto/matlab_kernel).
