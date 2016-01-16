@@ -34,7 +34,7 @@ sudo apt-get update
 sudo apt-get install pandoc texlive-latex-extra
 ```
 
-> You can then simply convert your notebooks to PDF as shown bellow. Checkout the [example templates](https://github.com/jupyter/nbconvert-examples/tree/master/latex_cell_style) to customize the style.
+> You can then simply convert your notebooks to PDF as shown bellow. Checkout the [example templates](https://github.com/jupyter/nbconvert-examples/tree/master/latex_cell_style) to customize the style. Use and edit the `clean_report.tplx` template in the HW folder to render a report hiding cluttered inline code.
 
 ```command
 jupyter nbconvert --to pdf HW1.ipynb
