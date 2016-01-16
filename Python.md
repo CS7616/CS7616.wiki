@@ -41,3 +41,8 @@ jupyter nbconvert --to pdf HW1.ipynb
 ```
 
 Once you've got Jupyter installed, take a look through the great written [tutorials](http://nbviewer.jupyter.org/github/jupyter/notebook/blob/master/docs/source/examples/Notebook/Examples%20and%20Tutorials%20Index.ipynb) or watch one on YouTube, a recent example [here](https://www.youtube.com/watch?v=Rc4JQWowG5I).
+
+To eventually benchmark your own implementations, you may want to check out the [Scikit-learn](http://scikit-learn.org/), a powerful, popular, python machine learning library.
+```command
+conda install scikit-learn
+```
