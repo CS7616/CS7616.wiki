@@ -11,7 +11,8 @@ For those who would like to use [Python](https://www.python.org/) for this cours
 * [Wakari.io](https://wakari.io/)  
 <img src="https://wakari.io/git_static/461296a7f900ef1aa6960f8020728f585d4a8dc0/img/wakari_io_black.png" width="200">
 > A Web-based Data Analysis platform that provides access to Python computing with Anaconda environments and Jupyter Notebooks included.
-* If you'd like to try out these tools without instillation, then perhaps you'd like to check out Wakari, although eventually you may require more computational power and memory than that is limitedly provided by freely. However you can easily setup your own system with these open source tools. The setup bellow will assume a Ubuntu installation for Python 3. Other configurations are easily supported by reading installation guides directly from the source providers, but for brevity we'll just cover Ubuntu + Python 3 using conda here.
+
+If you'd like to try out these tools without instillation, then perhaps you'd like to check out Wakari, although eventually you may require more computational power and memory than that is limitedly provided by freely. However you can easily setup your own system with these open source tools. The setup bellow will assume a Ubuntu installation for Python 3. Other configurations are easily supported by reading installation guides directly from the source providers, but for brevity we'll just cover Ubuntu + Python 3 using conda here.
 
 ### Installation
 Starting from a Ubuntu installation >= 14.04 LTS, download and install Anaconda from [here](https://www.continuum.io/downloads).
@@ -34,7 +35,7 @@ sudo apt-get update
 sudo apt-get install pandoc texlive-latex-extra
 ```
 
-> You can then simply convert your notebooks to PDF as shown bellow. Checkout the [example templates](https://github.com/jupyter/nbconvert-examples/tree/master/latex_cell_style) to customize the style. Use and edit the `clean_report.tplx` template in the HW folder to render a report hiding cluttered inline code.
+> You can then simply convert your notebooks to PDF as shown bellow. Checkout the [example templates](https://github.com/jupyter/nbconvert-examples/tree/master/latex_cell_style) to customize the style. Use and edit the [`clean_report.tplx`](https://github.com/CS7616/CS7616/blob/master/HW/HW0/clean_report.tplx) template in the HW folder to render a report hiding cluttered inline code.
 
 ```command
 jupyter nbconvert --to pdf HW1.ipynb
